@@ -9,6 +9,7 @@ import { currencyFormatter, getDiscountValue } from '@/helpers/cartHelpers';
 import { AllProductVariants } from '@/types/bundleTypes';
 import AddToButton from './AddToButton';
 import Carousel from './Carousel';
+import ProductInfo from './ProductInfo';
 import ResponsiveImage from './ResponsiveImage';
 import { RichText } from './RichText';
 import { Accordion, Modal } from 'react-bootstrap';
@@ -98,9 +99,7 @@ const ModalContent = ({
       </div>
       <div className="cf-modal-content p-3 p-md-4">
         <h2 className={`${kiro_extra_bold_700.className} product-title`}>{customProduct.title}</h2>
-        <p className="product-info">
-          {customProduct.preferTagline ? customProduct.tagline : title}
-        </p>
+        <ProductInfo customProduct={customProduct} variantTitle={title} />
         <p className='mb-0'>{ renderProductPrice() }</p>
         <div className="loox-rating" data-fetch data-id={looxReviewId} />
 
