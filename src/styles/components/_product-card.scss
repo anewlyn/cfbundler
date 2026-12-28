@@ -32,6 +32,16 @@
   margin-bottom: 4px;
 }
 
+.product-variant-title {
+  display: block;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.product-card .product-variant-title {
+  font-size: clamp(0.875rem, 3.8vw, 1rem);
+}
+
 .product-price {
   display: flex;
   gap: 4px;

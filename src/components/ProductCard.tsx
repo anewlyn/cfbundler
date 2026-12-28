@@ -6,6 +6,7 @@ import { useLoopContext } from '@/contexts/LoopProvider';
 import { currencyFormatter, getDiscountValue } from '@/helpers/cartHelpers';
 import { AllProductVariants } from '@/types/bundleTypes';
 import AddToButton from './AddToButton';
+import ProductInfo from './ProductInfo';
 import ResponsiveImage from './ResponsiveImage';
 
 interface ProductCardProps {
@@ -93,9 +94,7 @@ const ProductCard = ({ filter, customProduct, product, handleOpenInfoModal, isPr
       </div>
 
       <span className={`product-title ${kiro_extra_bold_700.className}`}>{customProduct.title}</span>
-      <span className="product-info">
-        {customProduct.preferTagline ? customProduct.tagline : title}
-      </span>
+      <ProductInfo customProduct={customProduct} variantTitle={title} />
       {renderProductPrice()}
 
       <AddToButton
